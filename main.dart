@@ -28,10 +28,10 @@ final days = <GenericDay>[
   Day20(),
   Day21(),
   Day23(),
-  Day24(),
   Day22(),
   Day25(),
   Day16Bis(),
+  Day24(),
 ];
 
 void main(List<String?> args) {
