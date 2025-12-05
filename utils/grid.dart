@@ -121,6 +121,8 @@ class Grid<T> {
     return s.join('');
   }
 
+  Set<(int, int)> get highlights => _highlight;
+
   /// Returns true if coordinate is outside the bounds of the Grid.
   bool outOfBounds(int x, int y) => x < 0 || x >= _w || y < 0 || y >= _h;
   bool pointOutOfBounds(Point p) => outOfBounds(p.xi, p.yi);
