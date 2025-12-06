@@ -2,8 +2,8 @@ import 'dart:io';
 
 import '../utils/index.dart';
 
-class Range {
-  Range(this.start, this.end);
+class RangeDay02 {
+  RangeDay02(this.start, this.end);
 
   final String start;
   final String end;
@@ -55,17 +55,17 @@ class Day02 extends GenericDay {
   Day02() : super(2);
 
   @override
-  List<Range> parseInput() {
+  List<RangeDay02> parseInput() {
     final file = File('input/aoc02.txt');
     try {
       final content = file.readAsStringSync().split('\n').first;
       final rangesStr = content.split(',');
-      final ranges = <Range>[];
+      final ranges = <RangeDay02>[];
 
       for (final range in rangesStr) {
         final data = range.split('-');
         if (data.length != 2) throw Exception('Parsing error');
-        ranges.add(Range(data[0], data[1]));
+        ranges.add(RangeDay02(data[0], data[1]));
       }
 
       return ranges;
